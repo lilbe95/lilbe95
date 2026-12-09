@@ -75,8 +75,6 @@ Fokus  : Membangun sistem backend yang rapi dan tangguh
 
 <img src="https://raw.githubusercontent.com/lilbe95/lilbe95/output/github-contribution-grid-snake.svg" width="100%"/>
 
-<sub>Animasi ini hanya muncul setelah GitHub Action snake.yml berhasil dijalankan minimal satu kali di repo lilbe95/lilbe95.</sub>
-
 </div>
 
 <br/>
